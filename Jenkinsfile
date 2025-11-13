@@ -1,4 +1,4 @@
-@Library('jenkins-shared-library') _
+@Library('jenkins-libraries') _
 
 ciPipeline(
     appName: 'demo-app'
